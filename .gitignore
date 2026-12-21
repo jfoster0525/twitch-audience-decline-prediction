@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# API credentials
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Raw datasets
+data/raw/
+
+# Generated modeling datasets
+data/processed/
+
+# Generated machine learning model artifacts
+models/*.joblib
