@@ -99,3 +99,11 @@ if __name__ == "__main__":
 
     print(f"\nModel saved to: {model_path}")
     print(f"Test predictions saved to: {predictions_path}")
+
+# Findings:
+# Random Forest achieved a test ROC-AUC of 0.7349 and average
+# precision of 0.1747 across 3,798 testing observations.
+# Average precision exceeded the test prevalence by approximately 3.27 times.
+# The model detected 81 of 203 actual decline events while generating 461 false positives.
+# Expanded chronological testing demonstrated predictive signal,
+# but also highlighted limited precision and recall.

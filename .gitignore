@@ -22,3 +22,6 @@ data/processed/
 
 # Generated machine learning model artifacts
 models/*.joblib
+
+# Local VS Code settings
+.vscode/

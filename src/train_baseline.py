@@ -103,8 +103,7 @@ if __name__ == "__main__":
     print(pd.DataFrame(results).round(4).to_string(index=False))
 
 # Findings:
-# Logistic regression achieved a ROC-AUC of 0.7824 and average
-# precision of 0.2492, outperforming the majority-class baseline.
-# The model detected 56.25% of actual decline events, although
-# low precision indicated a substantial false-positive rate.
-# Results are preliminary due to the limited validation period.
+# Logistic regression achieved an average precision of 0.0599
+# and ROC-AUC of 0.6585 on the expanded validation dataset.
+# Performance exceeded the majority-class baseline, although
+# precision and recall remained limited.

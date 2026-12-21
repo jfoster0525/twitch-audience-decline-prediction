@@ -97,3 +97,9 @@ if __name__ == "__main__":
 
     print("\nValidation performance:")
     print(pd.DataFrame(results).round(4).to_string(index=False))
+
+# Findings:
+# Random forest achieved the highest validation average precision
+# at 0.1742, compared with 0.1212 for gradient boosting.
+# At the default threshold, random forest achieved higher precision
+# but low recall, motivating classification threshold optimization.

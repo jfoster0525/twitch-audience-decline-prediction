@@ -46,7 +46,7 @@ SELECT
 FROM collection_intervals;
 
 -- Findings:
--- All 56 snapshots preserved the complete 161-member cohort.
--- Live observations accounted for 39.84% of collected records.
--- No invalid records or collection gaps exceeding six minutes were detected.
--- The average collection interval was 4.88 minutes.
+-- The collection pipeline produced 53,774 observations across
+-- 334 snapshots, preserving all 161 cohort members.
+-- No invalid records or collection gaps above six minutes were detected.
+-- The average collection interval was 4.98 minutes.
